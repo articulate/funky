@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/articulate/funky"
+    "url": "git+https://github.com/articulate/funky.git"
   },
   "author": "articulate",
   "license": "MIT",
