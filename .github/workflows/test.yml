@@ -15,6 +15,7 @@ jobs:
         node:
           - 18.x
           - 20.x
+          - 24.x
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v3
